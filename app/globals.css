@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@plugin "@tailwindcss/container-queries";
+@plugin "@tailwindcss/typography";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #f5f5f4;
+    color: #1c1917;
+    overflow-x: hidden;
+  }
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: #e7e5e4;
+  }
+}
+
+a,
+input,
+button,
+select,
+textarea {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-700/60 focus-visible:ring-offset-2 focus-visible:ring-offset-stone-100;
+}

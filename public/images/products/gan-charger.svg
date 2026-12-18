@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <rect width="640" height="640" fill="#e7e5e4"/>
+  <radialGradient id="g" cx="50%" cy="40%" r="60%">
+    <stop offset="0%" stop-color="#fafaf9"/>
+    <stop offset="100%" stop-color="#e7e5e4"/>
+  </radialGradient>
+  <rect width="640" height="640" fill="url(#g)"/>
+  <ellipse cx="320" cy="446" rx="140" ry="22" fill="#1c1917" opacity="0.16"/>
+  <!-- Prongs -->
+  <rect x="190" y="274" width="44" height="14" rx="7" fill="#a8a29e"/>
+  <rect x="190" y="348" width="44" height="14" rx="7" fill="#a8a29e"/>
+  <!-- GaN block -->
+  <rect x="224" y="210" width="218" height="222" rx="34" fill="#292524"/>
+  <rect x="234" y="220" width="198" height="202" rx="28" fill="#1c1917"/>
+  <!-- Burnt orange accent strip -->
+  <rect x="256" y="250" width="60" height="8" rx="4" fill="#c2410c"/>
+  <!-- USB ports face -->
+  <rect x="372" y="268" width="38" height="12" rx="6" fill="#ea580c"/>
+  <rect x="372" y="308" width="38" height="12" rx="6" fill="#57534e"/>
+  <rect x="372" y="348" width="38" height="16" rx="4" fill="#57534e"/>
+  <text x="278" y="388" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#d6d3d1">100W</text>
+  <text x="320" y="535" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#78716c">PULSE GAN 100W</text>
+</svg>

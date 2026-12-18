@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <rect width="640" height="640" fill="#e7e5e4"/>
+  <radialGradient id="g" cx="50%" cy="38%" r="60%">
+    <stop offset="0%" stop-color="#fafaf9"/>
+    <stop offset="100%" stop-color="#e7e5e4"/>
+  </radialGradient>
+  <rect width="640" height="640" fill="url(#g)"/>
+  <ellipse cx="320" cy="458" rx="140" ry="24" fill="#1c1917" opacity="0.18"/>
+  <!-- Weighted base -->
+  <rect x="210" y="410" width="220" height="44" rx="22" fill="#292524"/>
+  <ellipse cx="320" cy="414" rx="100" ry="12" fill="#44403c"/>
+  <!-- Charging puck for earbuds -->
+  <circle cx="385" cy="413" r="14" stroke="#c2410c" stroke-width="2" fill="#1c1917"/>
+  <!-- Steel stem -->
+  <path d="M292 414 L302 252 L338 252 L348 414 Z" fill="#1c1917"/>
+  <path d="M308 265 L312 405" stroke="#57534e" stroke-width="3" stroke-linecap="round"/>
+  <!-- MagSafe Floating Ring -->
+  <circle cx="320" cy="242" r="76" fill="#292524"/>
+  <circle cx="320" cy="242" r="64" fill="#1c1917"/>
+  <circle cx="320" cy="242" r="44" stroke="#ea580c" stroke-width="7"/>
+  <rect x="316" y="295" width="8" height="22" rx="4" fill="#ea580c"/>
+  <text x="320" y="535" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#78716c">ORBIT DOCK</text>
+</svg>

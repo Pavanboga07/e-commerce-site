@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <rect width="640" height="640" fill="#e7e5e4"/>
+  <radialGradient id="g" cx="50%" cy="40%" r="65%">
+    <stop offset="0%" stop-color="#fafaf9"/>
+    <stop offset="100%" stop-color="#e7e5e4"/>
+  </radialGradient>
+  <rect width="640" height="640" fill="url(#g)"/>
+  <ellipse cx="320" cy="455" rx="250" ry="26" fill="#1c1917" opacity="0.14"/>
+  <!-- Felt backing layer -->
+  <rect x="86" y="218" width="468" height="226" rx="24" fill="#57534e"/>
+  <!-- Leather top sheet -->
+  <rect x="82" y="206" width="476" height="224" rx="24" fill="#292524"/>
+  <rect x="98" y="222" width="444" height="192" rx="16" stroke="#c2410c" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.7"/>
+  <!-- Pen & subtle embossed logo -->
+  <rect x="448" y="264" width="12" height="118" rx="6" transform="rotate(14 448 264)" fill="#ea580c"/>
+  <polygon points="424,380 434,376 427,394" fill="#d6d3d1"/>
+  <rect x="130" y="366" width="44" height="8" rx="4" fill="#57534e"/>
+  <text x="320" y="535" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#78716c">ATELIER DESK MAT</text>
+</svg>

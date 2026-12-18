@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <rect width="640" height="640" fill="#e7e5e4"/>
+  <radialGradient id="g" cx="50%" cy="38%" r="60%">
+    <stop offset="0%" stop-color="#fafaf9"/>
+    <stop offset="100%" stop-color="#e7e5e4"/>
+  </radialGradient>
+  <rect width="640" height="640" fill="url(#g)"/>
+  <!-- Warm light cone -->
+  <polygon points="318,220 456,220 492,438 220,438" fill="#fed7aa" opacity="0.32"/>
+  <ellipse cx="320" cy="456" rx="150" ry="20" fill="#1c1917" opacity="0.16"/>
+  <!-- Weighted base -->
+  <rect x="170" y="424" width="150" height="30" rx="15" fill="#1c1917"/>
+  <!-- Knurled brass dial -->
+  <circle cx="210" cy="422" r="11" fill="#c2410c"/>
+  <!-- Lower arm -->
+  <line x1="255" y1="424" x2="196" y2="270" stroke="#292524" stroke-width="14" stroke-linecap="round"/>
+  <!-- Joint -->
+  <circle cx="196" cy="270" r="14" fill="#c2410c"/>
+  <!-- Upper arm -->
+  <line x1="196" y1="270" x2="365" y2="195" stroke="#292524" stroke-width="12" stroke-linecap="round"/>
+  <!-- Shade -->
+  <path d="M300 220 L460 220 L430 166 L336 166 Z" fill="#1c1917"/>
+  <rect x="316" y="216" width="128" height="8" rx="4" fill="#fb923c"/>
+  <text x="320" y="535" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#78716c">HALO TASK LAMP</text>
+</svg>

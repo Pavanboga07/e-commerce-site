@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none">
+  <rect width="640" height="640" fill="#e7e5e4"/>
+  <radialGradient id="g" cx="50%" cy="38%" r="60%">
+    <stop offset="0%" stop-color="#fafaf9"/>
+    <stop offset="100%" stop-color="#e7e5e4"/>
+  </radialGradient>
+  <rect width="640" height="640" fill="url(#g)"/>
+  <ellipse cx="320" cy="472" rx="145" ry="22" fill="#1c1917" opacity="0.18"/>
+  <!-- Top carry handle -->
+  <path d="M276 156 C276 126, 364 126, 364 156" stroke="#1c1917" stroke-width="18" stroke-linecap="round"/>
+  <!-- Main body -->
+  <rect x="192" y="156" width="256" height="314" rx="54" fill="#292524"/>
+  <!-- Front clean panel -->
+  <rect x="210" y="182" width="220" height="270" rx="42" fill="#1c1917"/>
+  <!-- Weather-sealed zip line -->
+  <path d="M210 250 Q320 264 430 250" stroke="#c2410c" stroke-width="4" stroke-linecap="round"/>
+  <rect x="308" y="251" width="24" height="10" rx="3" fill="#ea580c"/>
+  <!-- Quick access front slash pocket -->
+  <rect x="234" y="302" width="172" height="122" rx="22" fill="#292524"/>
+  <line x1="254" y1="332" x2="386" y2="332" stroke="#57534e" stroke-width="3" stroke-linecap="round"/>
+  <!-- Subtle orange brand tab -->
+  <rect x="304" y="422" width="32" height="8" rx="4" fill="#c2410c"/>
+  <text x="320" y="535" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#78716c">VERVE 20L PACK</text>
+</svg>

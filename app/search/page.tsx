@@ -3,7 +3,7 @@ import { CatalogClient } from "components/catalog-client";
 export const metadata = {
   title: "Shop All",
   description:
-    "Browse minimalist desk accessories, mechanical keypads, MagSafe chargers, and everyday carry packs.",
+    "Browse minimalist desk accessories, mechanical keypads, magnetic charging docks, and everyday carry packs.",
 };
 
 export default async function SearchPage({

@@ -171,7 +171,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "prod-03",
-    handle: "orbit-magsafe-stand",
+    handle: "orbit-magnetic-dock",
     title: "Orbit 3-in-1 Magnetic Dock",
     subtitle: "Weighted steel dock with Qi2 fast charging",
     category: "Tech Accessories",
@@ -184,7 +184,7 @@ export const PRODUCTS: Product[] = [
     isNew: true,
     rating: 4.9,
     reviewCount: 96,
-    image: "/images/products/magsafe-stand.svg",
+    image: "/images/products/magnetic-dock.svg",
     accentHex: "#ea580c",
     specs: [
       { label: "Output", value: "15W Magnetic Qi2 + 5W Watch + 5W Buds" },
@@ -198,7 +198,7 @@ export const PRODUCTS: Product[] = [
     ],
     sizes: ["Standard Dock"],
     variants: buildVariants(
-      "orbit-magsafe-stand",
+      "orbit-magnetic-dock",
       5299,
       [
         { name: "Graphite", hex: "#292524" },

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { CATEGORIES } from "lib/mock-store";
 
-export function KoraFooter() {
+export function SiteFooter() {
   return (
     <footer className="border-t border-stone-200 bg-stone-900 text-stone-300">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-4 lg:px-8">
@@ -15,17 +15,17 @@ export function KoraFooter() {
                 fill="none"
                 aria-hidden="true"
               >
-                <rect x="4" y="4" width="6" height="16" rx="1.5" fill="currentColor" />
                 <path
-                  d="M12 12L19 4M12 12L19 20"
+                  d="M5 19V5L19 19V5"
                   stroke="currentColor"
                   strokeWidth="2.8"
                   strokeLinecap="round"
+                  strokeLinejoin="round"
                 />
               </svg>
             </span>
             <span className="text-base font-bold uppercase tracking-[0.16em] text-white">
-              Kora Essentials
+              Noma Carry Co.
             </span>
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-stone-400">
@@ -72,14 +72,14 @@ export function KoraFooter() {
               </Link>
             </li>
             <li className="text-stone-400">Bengaluru · Mumbai · New Delhi</li>
-            <li className="text-stone-400">support@koraessentials.in</li>
+            <li className="text-stone-400">support@nomacarry.in</li>
           </ul>
         </div>
       </div>
 
       <div className="border-t border-stone-800">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-stone-500 sm:flex-row sm:px-6 lg:px-8">
-          <p>© {new Date().getFullYear()} Kora Essentials. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Noma Carry Co.. All rights reserved.</p>
           <p>Crafted in small batches · INR (₹) pricing incl. GST</p>
         </div>
       </div>

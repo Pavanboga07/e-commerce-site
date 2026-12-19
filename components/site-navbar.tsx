@@ -12,7 +12,7 @@ import {
 import { useCart } from "components/cart/cart-context";
 import { CATEGORIES } from "lib/mock-store";
 
-export function KoraNavbar() {
+export function SiteNavbar() {
   const { totalQuantity, openCart } = useCart();
   const router = useRouter();
   const [search, setSearch] = useState("");
@@ -57,17 +57,17 @@ export function KoraNavbar() {
                 fill="none"
                 aria-hidden="true"
               >
-                <rect x="4" y="4" width="6" height="16" rx="1.5" fill="currentColor" />
                 <path
-                  d="M12 12L19 4M12 12L19 20"
+                  d="M5 19V5L19 19V5"
                   stroke="currentColor"
                   strokeWidth="2.8"
                   strokeLinecap="round"
+                  strokeLinejoin="round"
                 />
               </svg>
             </span>
             <span className="text-base font-bold uppercase tracking-[0.14em] text-stone-900">
-              Kora
+              Noma
             </span>
           </Link>
         </div>

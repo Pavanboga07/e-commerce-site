@@ -12,4 +12,4 @@ export const sorting: SortFilterItem[] = [
 
 export const FREE_SHIPPING_THRESHOLD = 4999;
 export const STANDARD_SHIPPING_FEE = 199;
-export const SITE_NAME = "Kora Essentials";
+export const SITE_NAME = "Noma Carry Co.";

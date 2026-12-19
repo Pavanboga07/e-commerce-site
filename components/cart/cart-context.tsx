@@ -65,7 +65,7 @@ interface CartContextValue {
   clearLastOrder: () => void;
 }
 
-const STORAGE_KEY = "kora_essentials_cart_v1";
+const STORAGE_KEY = "noma_carry_cart_v1";
 
 const CartContext = createContext<CartContextValue | null>(null);
 
@@ -151,7 +151,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
   const clearCart = () => setItems([]);
 
   const placeOrder: CartContextValue["placeOrder"] = (details) => {
-    const orderNumber = `KORA-${Math.floor(10000 + Math.random() * 90000)}`;
+    const orderNumber = `NOMA-${Math.floor(10000 + Math.random() * 90000)}`;
     const order: OrderConfirmation = {
       orderNumber,
       customerName: details.customerName.trim(),

@@ -1,4 +1,4 @@
-# Kora Essentials
+# Noma Carry Co.
 
 Minimalist everyday carry & desk accessories storefront built with Next.js, TypeScript, and Tailwind CSS.
 
@@ -9,7 +9,7 @@ Minimalist everyday carry & desk accessories storefront built with Next.js, Type
 - Live category filtering, search, and price/featured sorting
 - Product detail pages with variant selection, specs, and related items
 - Slide-out shopping bag persisted in `localStorage` with free-shipping progress bar, quantity controls, and subtotal calculation
-- Mock express checkout flow with order confirmation modal (`KORA-XXXXX`)
+- Mock express checkout flow with order confirmation modal (`NOMA-XXXXX`)
 
 ## Getting Started
 

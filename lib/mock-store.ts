@@ -82,7 +82,7 @@ function buildVariants(
         colorHex: c.hex,
         size: s,
         priceInr: basePrice + sizeUpcharge,
-        sku: `KRA-${handle.slice(0, 4).toUpperCase()}-${ci + 1}${si + 1}`,
+        sku: `NMA-${handle.slice(0, 4).toUpperCase()}-${ci + 1}${si + 1}`,
         inStock: true,
       });
     });
